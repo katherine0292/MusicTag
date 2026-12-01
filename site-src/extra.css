@@ -342,3 +342,6 @@ html.zh h1,html.zh h2,html.zh h3{word-break:normal;overflow-wrap:normal;letter-s
 
 /* Chapter padding already stays at 28–44px; tighten the desktop voice-story rhythm. */
 @media(min-width:901px){.vs-step{min-height:220px}}
+
+/* collapsible blocks are always shown */
+.evidence-detail>.detail-title{padding:16px 20px;font-size:15px;font-weight:500;line-height:1.5;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
