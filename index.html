@@ -4,8 +4,9 @@
 .case-detail>.detail-title{padding:20px 0 6px;font-size:16px;font-weight:500;line-height:1.6;color:var(--acc-ink);overflow-wrap:anywhere}
 .evidence-detail>.detail-title{padding:16px 20px;font-size:15px;font-weight:500;line-height:1.5;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
 
-/* the cover is removed for now */
-#hero{display:none!important}
+/* long cover, full width, same 3:1 proportion as the CircleU page */
+.banner{max-width:none!important;margin:0!important;border-radius:0!important}
+.banner img{width:100%;height:auto;aspect-ratio:3/1!important;object-fit:cover}
 </style>
 <title>MusicTag | UX &amp; Interaction Design by Katherine Lin</title>
 <meta name="description" content="A music experience for listeners aged 65+: an accessible iPhone app, MusicTag tactile controls, recoverable voice search, and live interactive demonstrations.">
@@ -1077,7 +1078,7 @@ html.zh h1,html.zh h2,html.zh h3{word-break:normal;overflow-wrap:normal;letter-s
 <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Chapters"><div class="mh"><span class="word">MusicTag</span><button id="menu-close">✕</button></div><ol id="menu-list"></ol></div>
 
 <div class="sheet">
-<section class="banner" id="hero" aria-label="MusicTag"><img id="bn-img" width="2172" height="724" alt="MusicTag tactile remote, cobalt vinyl record and phone music player connected by flowing sound-wave ribbons." fetchpriority="high"></section>
+<section class="banner" id="hero" aria-label="MusicTag"><img id="bn-img" src="img/banner-wide.webp" width="2172" height="724" alt="MusicTag tactile remote, cobalt vinyl record and phone music player connected by flowing sound-wave ribbons." fetchpriority="high"></section>
 
 <!-- 01 overview -->
 <section class="ch intro" id="c-overview" data-nav="nav.ov">
